@@ -1,0 +1,15 @@
+# Maven / NetBeans
+target/
+nbproject/private/
+nbactions.xml
+
+# Log que genera la simulación al ejecutarse
+hawkins.txt
+
+# Compilados
+*.class
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
